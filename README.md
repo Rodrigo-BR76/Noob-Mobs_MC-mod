@@ -14,6 +14,8 @@ Mod para Minecraft 1.21.4 (Fabric) que altera o comportamento padrão dos mobs h
 * **Fantasma (Phantom):** Apenas despenca do ar e se desmancha no chão mesmo sem acertar o alvo.
 
 
+>(vibecode by Gemini)<
+
 
 ## Setup
 
