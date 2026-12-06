@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "mobs-mod",
+	"version": "${version}",
+	"name": "Mobs Mod",
+	"description": "This mod changes creature behavior to improve gameplay!",
+	"authors": [
+		"RAF1976BRA!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/mobs-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.noob.mobsmod.MobsMod"
+		],
+		"client": [
+			"com.noob.mobsmod.client.MobsModClient"
+		]
+	},
+	"mixins": [
+		"mobs-mod.mixins.json",
+		{
+			"config": "mobs-mod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
