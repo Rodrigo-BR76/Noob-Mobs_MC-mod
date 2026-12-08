@@ -20,6 +20,8 @@ Mod para Minecraft 1.21.4 (Fabric) que altera o comportamento padrão dos mobs h
 ## Setup
 
 For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+[https://fabricmc.net/develop/template/]
+[https://modrinth.com/mod/fabric-api?loader=fabric&version=1.21.4]
 
 ## License
 
